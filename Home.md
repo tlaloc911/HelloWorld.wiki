@@ -1,12 +1,8 @@
 # Welcome to the HelloWorld wiki!
 
-# Departments
+## Business flows and rules
 
-## Logistics
-
-### Scenarios and Flows
-
-### Systems
+## Applications
 
 * [Commercial System](Commercial System)
 
