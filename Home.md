@@ -3,8 +3,7 @@
 ## Business flows and rules
 
 ## Applications
-
-* [Commercial System](Commercial System.md)
+[Commericial System](Commercial-System)
 
 ### Change Log
 
