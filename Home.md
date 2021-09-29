@@ -10,16 +10,6 @@
 
 * [Commercial System](Commercial System)
 
-### Commands
-
-### Components
-
-### Datamodel
-
-#### Interfaces and Services
-
-
 ### Change Log
 
-
-#
+[Change 123](Change 123)
