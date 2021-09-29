@@ -3,8 +3,10 @@
 ## Business flows and rules
 
 ## Applications
-[Commericial System](Commercial-System)
+[Commercial System](Commercial-System)
 
-### Change Log
+### Releases
 
+
+### Releases
 [Change 123](Change-123)
