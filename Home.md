@@ -8,5 +8,5 @@
 ### Releases
 
 
-### Releases
-[Change 123](Change-123)
+### Changes
+[Changes 123](Change-123)
